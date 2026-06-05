@@ -1,0 +1,134 @@
+name: meesho_app
+description: "Meesho Clone App"
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  firebase_core: ^2.24.0
+  firebase_auth: ^4.17.3
+  cloud_firestore: ^4.9.7
+  firebase_storage: ^11.5.3
+  provider: ^6.1.1
+  image_picker: ^1.0.4
+  cached_network_image: ^3.3.0
+  shimmer: ^3.0.0
+  carousel_slider: ^5.1.1  # Updated to latest version
+  intl: ^0.18.1
+  speech_to_text: ^6.6.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/slide_img/banner1.png
+    - assets/images/slide_img/banner2.png
+    - assets/images/slide_img/banner3.jpg
+    - assets/images/slide_img/banner4.webp
+    - assets/images/beauty/beauty1.png
+    - assets/images/jewellery/j1.jpg
+    - assets/images/profile/profile.webp
+
+
+    - assets/images/women/k1.jpeg
+    - assets/images/women/k2.png
+    - assets/images/women/k3.webp
+    - assets/images/women/k4.webp
+    - assets/images/women/s1.jpeg
+    - assets/images/women/s2.webp
+    - assets/images/women/s3.webp
+    - assets/images/women/s5.jpg
+    - assets/images/women/s4.webp
+    - assets/images/women/s6.webp
+    - assets/images/women/t1.jpg
+    - assets/images/women/t2.webp
+    - assets/images/women/t3.jpg
+
+    - assets/images/men/s12.jpg
+    - assets/images/men/s1.jpg
+    - assets/images/men/s2.webp
+    - assets/images/men/s3.webp
+    - assets/images/men/s4.jpg
+    - assets/images/men/s5.webp
+    - assets/images/men/s6.jpg
+    - assets/images/men/s7.webp
+    - assets/images/men/s8.jpg
+    - assets/images/men/s9.jpg
+    - assets/images/men/s10.jpg
+    - assets/images/men/s11.jpg
+    - assets/images/men/s12.jpg
+
+
+    - assets/images/kids/kw1.webp
+    - assets/images/kids/kw2.jpg
+    - assets/images/kids/kw3.webp
+    - assets/images/kids/kw4.webp
+    - assets/images/kids/kw5.jpg
+    - assets/images/kids/kw6.jpg
+    - assets/images/kids/kw7.jpg
+    - assets/images/kids/kw8.jpg
+    - assets/images/kids/kw1.webp
+
+
+    - assets/images/home/clock.jpg
+    - assets/images/home/h1.jpg
+    - assets/images/home/h2.jpg
+    - assets/images/home/h3.jpg
+    - assets/images/home/h4.jpg
+    - assets/images/home/h5.webp
+    - assets/images/home/h6.webp
+  
+    - assets/images/beauty/b1.avif
+    - assets/images/beauty/b2.webp
+    - assets/images/beauty/b3.jpg
+    - assets/images/beauty/b4.jpg
+    - assets/images/beauty/b5.webp
+    - assets/images/beauty/b6.jpg
+     
+    - assets/images/electronics/e1.jpg
+    - assets/images/electronics/e2.jpg
+    - assets/images/electronics/e3.jpg
+    - assets/images/electronics/e4.jpeg
+    - assets/images/electronics/e5.jpg
+    - assets/images/electronics/e6.jpg
+    - assets/images/electronics/e7.webp
+    - assets/images/electronics/e8.webp
+    - assets/images/electronics/e9.webp
+    - assets/images/electronics/e10.jfif
+    - assets/images/electronics/e11.jpg    
+
+
+    - assets/images/shoes/s2.jpg
+    - assets/images/shoes/s1.jpg
+    - assets/images/shoes/s3.jpg
+    - assets/images/shoes/s4.jpg
+    - assets/images/shoes/s5.jpg
+    - assets/images/shoes/s6.jpg
+    - assets/images/shoes/s7.png
+    - assets/images/shoes/s8.jpg
+      
+    - assets/images/watches/w5.jfif
+    - assets/images/watches/w1.jpg
+    - assets/images/watches/w2.jfif
+    - assets/images/watches/w3.jpeg
+    - assets/images/watches/w4.jpg
+    - assets/images/watches/w5.jfif
+    - assets/images/watches/w6.jpg
+    - assets/images/watches/w7.jpg
+    - assets/images/watches/w8.webp
+
+
+
+
+  

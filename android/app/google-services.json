@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1020219582708",
+    "project_id": "meesho-app-7872e",
+    "storage_bucket": "meesho-app-7872e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1020219582708:android:b21634f213732ef89696a1",
+        "android_client_info": {
+          "package_name": "com.example.meesho_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBru7SopRbJHrXsJ0EA_4wFGIJ5-AXm4gI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
